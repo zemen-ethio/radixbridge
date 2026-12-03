@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Documentation
+    url: https://github.com/zemen-ethio/RADIXBRIDGE/tree/main/docs
+    about: Architecture, language, CLI reference, results, roadmap, and FAQ.
+  - name: Security report
+    url: https://github.com/zemen-ethio/RADIXBRIDGE/security/advisories/new
+    about: Report a security-sensitive issue privately.

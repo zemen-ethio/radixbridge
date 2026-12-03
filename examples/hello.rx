@@ -1,0 +1,6 @@
+# Carry-free native island: one binary -> native crossing per input, one back at print.
+range 1000000;
+let a = 123;
+let b = 456;
+let c = a * b + 17 * a - b;
+print c;

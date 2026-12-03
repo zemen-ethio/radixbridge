@@ -1,0 +1,9 @@
+# '%' is binary-only, so the planner must keep this loop binary (a naive native policy pays for it).
+range 100000000;
+let h = 17;
+let i = 0;
+while i < 20 {
+    h = (h * 31 + i) % 1000003;
+    i = i + 1;
+}
+print h;

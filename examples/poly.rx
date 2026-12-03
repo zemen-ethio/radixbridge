@@ -1,0 +1,10 @@
+# Accumulator should stay NATIVE across the loop; the binary loop counter i is encoded each pass.
+range 1000000000;
+let x = 7;
+let acc = 0;
+let i = 0;
+while i < 10 {
+    acc = acc * x + i;
+    i = i + 1;
+}
+print acc;

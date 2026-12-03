@@ -1,0 +1,66 @@
+name: Feature or model proposal
+description: Propose a capability, model improvement, or roadmap item.
+title: "[proposal]: "
+labels: ["enhancement", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please check docs/ROADMAP.md first. Large changes should be discussed before
+        implementation so that scope and evidence expectations are clear.
+
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Kind of proposal
+      options:
+        - Compiler / planner / IR
+        - RNS / RRNS / error correction
+        - Carrier or noise model
+        - Simulator experiment
+        - Documentation
+        - Hardware / Phase 1+ plan
+        - Other
+    validations:
+      required: true
+
+  - type: input
+    id: roadmap
+    attributes:
+      label: Related roadmap item
+      description: For example O-1, F-1, or DR-3. Leave blank if none.
+      placeholder: O-3
+    validations:
+      required: false
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem
+      description: What is missing or wrong today?
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed change
+      description: What should be built or modelled? Include equations or references if relevant.
+    validations:
+      required: true
+
+  - type: textarea
+    id: evidence
+    attributes:
+      label: How would we verify it?
+      description: What command, test, or measurement would show that it works?
+    validations:
+      required: true
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+      description: Other approaches, and why they are less suitable.
+    validations:
+      required: false

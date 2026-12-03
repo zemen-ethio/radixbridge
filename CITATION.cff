@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use this software or its results in research, please cite it as below."
+type: software
+title: "RADIXBRIDGE: A Compiler, Virtual Machine, and Channel Simulator for Native-Valued Computing"
+abstract: >-
+  RADIXBRIDGE is a software model of a multi-valued, residue-based computing architecture.
+  It provides the NBX compiler and virtual machine, redundant residue number system arithmetic,
+  a cost-model planner implementing Convert-Late/Convert-Rare across a Radix Bridge, and a
+  Phase 0 channel simulator for electrical and photonic carriers. All results are model results,
+  not hardware measurements.
+authors:
+  - family-names: Belay
+    given-names: Misgan
+    website: "https://github.com/zemen-ethio"
+version: "0.1.0"
+date-released: "2026-12-03"
+license: MIT
+repository-code: "https://github.com/zemen-ethio/RADIXBRIDGE"
+url: "https://github.com/zemen-ethio/RADIXBRIDGE"
+keywords:
+  - residue number system
+  - redundant residue number system
+  - radix bridge
+  - native-valued computing
+  - photonic computing
+  - compiler
+  - virtual machine
+  - error correction
+  - multi-valued logic

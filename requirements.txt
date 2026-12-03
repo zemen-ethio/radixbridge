@@ -1,0 +1,3 @@
+# NumPy is required only by radix_bridge_sim.py.
+# nbx.py uses the Python standard library exclusively.
+numpy>=1.21

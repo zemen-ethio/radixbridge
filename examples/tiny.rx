@@ -1,0 +1,6 @@
+# Small values so an 8-level voltage carrier (range about +-419) can host it.
+range 200;
+let a = 7;
+let b = 9;
+let c = a * b + 5 * a - b;
+print c;
